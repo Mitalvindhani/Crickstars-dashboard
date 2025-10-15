@@ -1,25 +1,21 @@
-import logo from './logo.svg';
-import './App.css';
+import "./App.css"
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom"
+import Crick from "./components/crick"
+import NotFound from "./components/notFound"
+import HomePage from "./components/HomePage"
+import LivePage from "./components/LivePage"
 
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+	return (
+		<Router>
+			<Routes>
+				<Route path="/" element={<HomePage />} />
+				<Route path="/:matchId/:matchType" element={<Crick />} />
+				<Route path="/liveMatch/:matchId/:matchType" element={<LivePage/>} />
+				<Route path="*" element={<NotFound />} />
+			</Routes>
+		</Router>
+	)
 }
 
-export default App;
+export default App

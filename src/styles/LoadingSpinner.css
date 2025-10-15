@@ -1,0 +1,73 @@
+.loading-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(34, 34, 37, 0.1);
+    backdrop-filter: blur(4px);
+    transition: opacity 0.3s ease-out;
+  }
+  
+  .spinner-wrapper {
+    position: relative;
+  }
+  
+  .spinner {
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    border: 4px solid transparent;
+    border-top-color: #3747DE;
+    border-right-color: #FFFFFF;
+    border-bottom-color: #3747DE;
+    border-left-color: #FFFFFF;
+    animation: spin 1s linear infinite;
+  }
+  
+  .pulse-border {
+    position: absolute;
+    inset: 0;
+    height: 48px;
+    width: 48px;
+    border-radius: 50%;
+    border: 1px solid #717171;
+    opacity: 0.5;
+    animation: pulse 1.5s infinite;
+  }
+  
+  .spinner-core {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    height: 16px;
+    width: 16px;
+    border-radius: 50%;
+    background-color: #222225;
+  }
+  
+  /* Animations */
+  @keyframes spin {
+    0% {
+      transform: rotate(0deg);
+    }
+    100% {
+      transform: rotate(360deg);
+    }
+  }
+  
+  @keyframes pulse {
+    0%, 100% {
+      transform: scale(1);
+      opacity: 0.5;
+    }
+    50% {
+      transform: scale(1.2);
+      opacity: 0.2;
+    }
+  }
+  

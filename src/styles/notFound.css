@@ -1,0 +1,72 @@
+.notfound-page {
+  width: 100%;
+  min-height: 100vh;
+  margin: auto;
+  position: relative;
+  background-color: #f9f9f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+}
+
+.logo-container {
+  position: absolute;
+  top: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.found-logo {
+  height: 65px;
+  width: auto;
+  margin-left: auto;
+}
+
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 778.14px;
+  height: auto;
+}
+
+.not-found {
+  max-width: 100%;
+  height: auto;
+}
+
+
+@media only screen and (max-width: 1024px) {
+  .image-wrapper {
+    width: 600px;
+  }
+
+  .found-logo {
+    height: 55px;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .logo-container {
+    top: 20px;
+  }
+
+  .found-logo {
+    height: 45px;
+  }
+
+  .image-wrapper {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .not-found {
+    width: 100%;
+    height: auto;
+  }
+}
